@@ -1,4 +1,5 @@
 print furry ASCII arts
+
 have 21 arts!!! (many)
 
 name	 arg
