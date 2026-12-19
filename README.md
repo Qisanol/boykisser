@@ -2,6 +2,7 @@ print furry ASCII arts
 
 have 21 arts!!! (many)
 
+![image](image_example.png)
 
 example:
 
